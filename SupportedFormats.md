@@ -1,5 +1,3 @@
-# Supported Formats
-
 Below is the full list of formats supported by `io_game3dee`, listed by game engine.
 
 ## [Atmosfear](https://carnivores.fandom.com/wiki/AtmosFear)
